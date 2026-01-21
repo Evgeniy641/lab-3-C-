@@ -1,0 +1,8 @@
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\bin\Debug\лаба 3.exe.config
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\bin\Debug\лаба 3.exe
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\bin\Debug\лаба 3.pdb
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\obj\Debug\лаба 3.csproj.AssemblyReference.cache
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\obj\Debug\лаба 3.csproj.CoreCompileInputs.cache
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\obj\Debug\лаба 3.exe
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\obj\Debug\лаба 3.pdb
+C:\Users\79223\OneDrive\Рабочий стол\лаба 3\лаба 3\лаба 3\obj\Debug\лаба 3.exe.config
